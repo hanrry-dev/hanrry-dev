@@ -49,13 +49,13 @@ My goal is simple: write clean code, build reliable and efficient software, and 
 </p>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="48" alt="NumPy" />
+  <img src="https://img.icons8.com/?size=100&id=13679&format=png&color=000000" height="48" alt="java" />
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
+  <img src="https://img.icons8.com/?size=100&id=tmEqIUErLJVM&format=png&color=000000" height="48" alt="linux" />
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="48" alt="OpenCV" />
+  <img src="https://img.icons8.com/?size=100&id=61466&format=png&color=000000" height="48" alt="intelli" />
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="48" alt="TensorFlow" />
+  <img src="https://img.icons8.com/?size=100&id=90519&format=png&color=000000" height="48" alt="Springboot" />
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="48" alt="PyTorch" />
   &nbsp;&nbsp;
