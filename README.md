@@ -73,7 +73,7 @@ My goal is simple: write clean code, build reliable and efficient software, and 
     srcset="https://raw.githubusercontent.com/midnightshady/midnightshady/output/pacman-contribution-graph.svg">
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hanrrydev/hanrrydev/output/pacman-contribution-graph-dark.svg">
+  <img src="https://raw.githubusercontent.com/hanrry-dev/hanrry-dev/output/pacman-contribution-graph-dark.svg">
 </p>
 
 
