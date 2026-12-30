@@ -44,9 +44,6 @@ My goal is simple: write clean code, build reliable and efficient software, and 
 
 <h2 align="center">💻 Tech Stack</h2>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,vscode,react,c,aws" />
-</p>
 
 <p align="center">
   <img src="https://img.icons8.com/?size=100&id=13679&format=png&color=000000" height="48" alt="java" />
@@ -60,6 +57,9 @@ My goal is simple: write clean code, build reliable and efficient software, and 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="48" alt="Jupyter" />
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="48" alt="Google Cloud" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,vscode,react,c,aws" />
 </p>
 
 ### 
