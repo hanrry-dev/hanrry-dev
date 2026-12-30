@@ -59,6 +59,6 @@ My goal is simple: write clean code, build reliable and efficient software, and 
   <img src="https://img.icons8.com/?size=100&id=33039&format=png&color=000000" height="48" alt="aws" />
 </p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,vscode,react,c,googlecloud" />
+  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,docker,git,github,vscode,react,c,googlecloud" />
 </p>
 
