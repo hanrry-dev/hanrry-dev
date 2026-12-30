@@ -45,13 +45,13 @@ My goal is simple: write clean code, build reliable and efficient software, and 
 <h2 align="center">💻 Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,mysql,docker,git,github,vscode,html,css,c,aws" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,vscode,react,c,aws" />
 </p>
 
 <p align="center">
   <img src="https://img.icons8.com/?size=100&id=13679&format=png&color=000000" height="48" alt="java" />
   &nbsp;&nbsp;
-  <img src="https://img.icons8.com/?size=100&id=tmEqIUErLJVM&format=png&color=000000" height="48" alt="linux" />
+  <img src="https://img.icons8.com/?size=100&id=17842&format=png&color=000000" height="48" alt="linux" />
   &nbsp;&nbsp;
   <img src="https://img.icons8.com/?size=100&id=61466&format=png&color=000000" height="48" alt="intelli" />
   &nbsp;&nbsp;
