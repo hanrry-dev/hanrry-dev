@@ -32,18 +32,15 @@ My goal is simple: write clean code, build reliable and efficient software, and 
  <h2 align="center">🤝 Connect</h2>
 
 <p align="center">
-  <a href="https://github.com/midnightshady">
+  <a href="https://github.com/hanrry-dev">
     <img src="https://skillicons.dev/icons?i=github" height="45" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/kaif-qureshi-999457339">
+  <a href="https://www.linkedin.com/in/hanrry-ravel-monteiro-de-souza-456840412/">
     <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="mailto:kaifqureshi3672@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="45" />
-  </a>
-</p>
+  
 
 <h2 align="center">💻 Tech Stack</h2>
 
