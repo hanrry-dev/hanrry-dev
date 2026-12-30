@@ -56,10 +56,10 @@ My goal is simple: write clean code, build reliable and efficient software, and 
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="48" alt="Jupyter" />
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="48" alt="Google Cloud" />
+  <img src="https://img.icons8.com/?size=100&id=33039&format=png&color=000000" height="48" alt="aws" />
 </p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,vscode,react,c,aws" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,vscode,react,c,googlecloud" />
 </p>
 
 ### 
